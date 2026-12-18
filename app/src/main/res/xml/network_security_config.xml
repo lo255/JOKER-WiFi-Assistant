@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        Captive portals (MikroTik Hotspot, TP-Link, Ubiquiti, public Wi-Fi routers)
+        frequently serve initial redirect probes and local login pages over plain HTTP.
+        Keep system certificates trusted and restrict user-added CAs.
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JOKER</string>
+    <string name="app_subtitle">Wi-Fi Smart Captive Portal Login</string>
+    <string name="phase_badge">Phase 2 of 7</string>
+    <string name="phase_one_title">Network Detection Engine Active</string>
+    <string name="phase_one_summary">Project foundation is intact with a live ConnectivityManager / NetworkCallback engine detecting Wi-Fi, open internet, no-internet Wi-Fi, and captive portals.</string>
+
+    <string name="lang_switch_label">ع</string>
+    <string name="lang_switch_cd">Switch language between Arabic and English</string>
+    <string name="app_logo_cd">JOKER Wi-Fi Smart Login emblem</string>
+
+    <string name="section_live_monitor">Live Network Monitor</string>
+    <string name="state_disconnected">Wi-Fi Disconnected</string>
+    <string name="state_checking">Checking network…</string>
+    <string name="state_internet_ok">Internet Available</string>
+    <string name="state_no_internet">Connected, No Internet</string>
+    <string name="state_portal_detected">Captive Portal Detected</string>
+    <string name="state_authenticated">Connection Validated</string>
+    <string name="state_error">Unable to Inspect Network</string>
+    <string name="label_ssid">Network Name (SSID)</string>
+    <string name="label_gateway">Gateway IP</string>
+    <string name="label_local_ip">Local IP Address</string>
+    <string name="label_dns">DNS Servers</string>
+    <string name="label_portal_url">Detected Portal URL</string>
+    <string name="label_detection_source">Detection Source</string>
+    <string name="label_vendor_hint">Possible Portal Vendor</string>
+    <string name="value_unavailable">Unavailable</string>
+    <string name="value_ssid_permission_needed">Location permission required for SSID</string>
+    <string name="btn_grant_location">Allow Location for SSID</string>
+    <string name="btn_refresh_network">Re-check Network</string>
+    <string name="source_none">None</string>
+    <string name="source_system">System Capability</string>
+    <string name="source_probe">Direct HTTP Probe</string>
+    <string name="source_combined">System + HTTP Probe</string>
+    <string name="vendor_unknown">Unknown</string>
+    <string name="vendor_mikrotik">MikroTik Hotspot</string>
+    <string name="vendor_tplink">TP-Link / Omada</string>
+    <string name="vendor_unifi">Ubiquiti UniFi</string>
+    <string name="vendor_generic">Generic HTML Form</string>
+    <string name="phase_two_readonly_note">Read-only detection mode — login submission and WebView are deferred to Phase 3.</string>
+
+    <string name="section_project_identity">Project Identity &amp; Environment</string>
+    <string name="label_project_name">Project</string>
+    <string name="label_package_id">Package ID</string>
+    <string name="label_device_sdk">Current Device</string>
+    <string name="label_supported_sdk">Compatibility</string>
+    <string name="value_supported_sdk">Android 7.0 – 17 (API 24–37)</string>
+    <string name="value_privacy">100% Local · No External Servers</string>
+    <string name="label_privacy">Privacy</string>
+
+    <string name="section_architecture">Clean Modular Architecture</string>
+    <string name="arch_monitor">Network Monitor (monitor)</string>
+    <string name="arch_monitor_desc">Real-time tracking via ConnectivityManager and NetworkCallback</string>
+    <string name="arch_portal">Portal Detector (portal)</string>
+    <string name="arch_portal_desc">Captive portal, Gateway, DNS, and vendor detection</string>
+    <string name="arch_login">Login &amp; WebView Engine (login / webview)</string>
+    <string name="arch_login_desc">MikroTik, TP-Link, Ubiquiti, cookies, redirects, and JS support</string>
+    <string name="arch_autolaunch">Auto-Launch Coordinator (autolaunch)</string>
+    <string name="arch_autolaunch_desc">Smart notifications and Android OS restriction handling</string>
+    <string name="arch_diagnostics">Diagnostics &amp; Repair (diagnostics)</string>
+    <string name="arch_diagnostics_desc">DNS, gateway reachability, redirect, SSL, and timeout checks</string>
+    <string name="arch_data">Database &amp; Settings (data / settings)</string>
+    <string name="arch_data_desc">Connection history without automatic password saving</string>
+
+    <string name="section_roadmap">Implementation Roadmap</string>
+    <string name="phase_1_name">Phase 1 · Base Project, Gradle &amp; Manifest</string>
+    <string name="phase_2_name">Phase 2 · Captive Portal Detection Engine</string>
+    <string name="phase_3_name">Phase 3 · Login Engine &amp; WebView</string>
+    <string name="phase_4_name">Phase 4 · Auto-Launch &amp; Android Limits</string>
+    <string name="phase_5_name">Phase 5 · Network Diagnostics &amp; Repair</string>
+    <string name="phase_6_name">Phase 6 · Arabic &amp; English Full UI</string>
+    <string name="phase_7_name">Phase 7 · Tests, Build &amp; APK Release</string>
+    <string name="status_done">Done</string>
+    <string name="status_upcoming">Upcoming</string>
+
+    <string name="section_constraints">Android Constraints (Non-System APK)</string>
+    <string name="constraint_portal_handler_title">Replacing System Captive Portal App</string>
+    <string name="constraint_portal_handler_desc">On Android 7+, regular APKs cannot silently override the system CaptivePortalLogin handler without system privileges or root. Official fallback: NetworkCallback + instant notification to open JOKER in one tap.</string>
+    <string name="constraint_api23_title">Android 6 (API 23)</string>
+    <string name="constraint_api23_desc">Configured with minSdk 24 (Android 7.0) to match modern Compose and AndroidX libraries in this build environment.</string>
+    <string name="constraint_ssid_title">Reading Wi-Fi Name (SSID)</string>
+    <string name="constraint_ssid_desc">Starting with Android 8.1+, reading the connected Wi-Fi SSID requires precise location permission, with graceful fallback if denied.</string>
+    <string name="constraint_oem_title">OEM Background Limits (Xiaomi / OPPO / Vivo / Samsung)</string>
+    <string name="constraint_oem_desc">Several OEM skins restrict background listeners; battery exemption guidance will be provided in Phase 4.</string>
+    <string name="expand_cd">Toggle details</string>
+</resources>

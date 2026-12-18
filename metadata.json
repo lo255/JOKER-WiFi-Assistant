@@ -1,0 +1,6 @@
+{
+  "name": "الجوكر | JOKER",
+  "description": "المساعد الذكي لتسجيل الدخول إلى شبكات Wi-Fi وبوابات Captive Portal (MikroTik، TP-Link، Ubiquiti).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

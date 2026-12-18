@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الجوكر | JOKER</string>
+    <string name="app_subtitle">المساعد الذكي لتسجيل الدخول إلى شبكات Wi-Fi</string>
+    <string name="phase_badge">المرحلة 2 من 7</string>
+    <string name="phase_one_title">تم تشغيل محرك اكتشاف الشبكات</string>
+    <string name="phase_one_summary">الهيكل الأساسي جاهز مع محرك ConnectivityManager / NetworkCallback لاكتشاف Wi-Fi وبوابات Captive Portal والإنترنت المتاح والشبكات دون إنترنت.</string>
+
+    <string name="lang_switch_label">EN</string>
+    <string name="lang_switch_cd">تبديل اللغة بين العربية والإنجليزية</string>
+    <string name="app_logo_cd">شعار تطبيق الجوكر لشبكات الواي فاي</string>
+
+    <string name="section_live_monitor">مراقب الشبكة المباشر</string>
+    <string name="state_disconnected">غير متصل بـ Wi-Fi</string>
+    <string name="state_checking">جارٍ فحص الشبكة…</string>
+    <string name="state_internet_ok">الإنترنت متاح</string>
+    <string name="state_no_internet">متصل دون إنترنت</string>
+    <string name="state_portal_detected">تم اكتشاف بوابة تسجيل دخول</string>
+    <string name="state_authenticated">تم التحقق من الاتصال</string>
+    <string name="state_error">تعذّر فحص الشبكة</string>
+    <string name="label_ssid">اسم الشبكة (SSID)</string>
+    <string name="label_gateway">بوابة الشبكة (Gateway)</string>
+    <string name="label_local_ip">عنوان IP المحلي</string>
+    <string name="label_dns">خوادم DNS</string>
+    <string name="label_portal_url">رابط البوابة المكتشف</string>
+    <string name="label_detection_source">مصدر الاكتشاف</string>
+    <string name="label_vendor_hint">نوع البوابة المحتمل</string>
+    <string name="value_unavailable">غير متاح</string>
+    <string name="value_ssid_permission_needed">يتطلب إذن الموقع لعرض الاسم</string>
+    <string name="btn_grant_location">السماح بإذن الموقع لعرض SSID</string>
+    <string name="btn_refresh_network">إعادة فحص الشبكة</string>
+    <string name="source_none">لا يوجد</string>
+    <string name="source_system">إشارة النظام (NetworkCapabilities)</string>
+    <string name="source_probe">فحص HTTP مباشر</string>
+    <string name="source_combined">إشارة النظام + فحص HTTP</string>
+    <string name="vendor_unknown">غير محدد</string>
+    <string name="vendor_mikrotik">MikroTik Hotspot</string>
+    <string name="vendor_tplink">TP-Link / Omada</string>
+    <string name="vendor_unifi">Ubiquiti UniFi</string>
+    <string name="vendor_generic">نموذج HTML عام</string>
+    <string name="phase_two_readonly_note">وضع القراءة والاكتشاف فقط — لا يتم تنفيذ تسجيل الدخول أو فتح WebView في هذه المرحلة.</string>
+
+    <string name="section_project_identity">هوية المشروع والبيئة</string>
+    <string name="label_project_name">المشروع</string>
+    <string name="label_package_id">الحزمة</string>
+    <string name="label_device_sdk">الجهاز الحالي</string>
+    <string name="label_supported_sdk">نطاق التوافق</string>
+    <string name="value_supported_sdk">Android 7.0 – 17 (API 24–37)</string>
+    <string name="value_privacy">محلي 100% · دون خوادم خارجية</string>
+    <string name="label_privacy">الخصوصية</string>
+
+    <string name="section_architecture">الهيكل البرمجي (Clean Modular)</string>
+    <string name="arch_monitor">مراقبة الشبكة (monitor)</string>
+    <string name="arch_monitor_desc">متابعة الاتصال عبر ConnectivityManager و NetworkCallback</string>
+    <string name="arch_portal">اكتشاف البوابة (portal)</string>
+    <string name="arch_portal_desc">كشف Captive Portal و Gateway و DNS ومزودي الخدمة</string>
+    <string name="arch_login">محرك الدخول والمتصفح (login / webview)</string>
+    <string name="arch_login_desc">دعم MikroTik و TP-Link و Ubiquiti و Cookies و JS</string>
+    <string name="arch_autolaunch">التشغيل التلقائي (autolaunch)</string>
+    <string name="arch_autolaunch_desc">إشعارات ذكية والتعامل مع قيود النظام وإصدارات Android</string>
+    <string name="arch_diagnostics">التشخيص والإصلاح (diagnostics)</string>
+    <string name="arch_diagnostics_desc">فحص DNS والبوابة والتحويلات و SSL وانتهاء المهلة</string>
+    <string name="arch_data">قاعدة البيانات والإعدادات (data / settings)</string>
+    <string name="arch_data_desc">سجل المحاولات دون حفظ كلمات المرور تلقائياً</string>
+
+    <string name="section_roadmap">خارطة التنفيذ</string>
+    <string name="phase_1_name">المرحلة 1 · الهيكل الأساسي و Gradle و Manifest</string>
+    <string name="phase_2_name">المرحلة 2 · محرك اكتشاف Captive Portal</string>
+    <string name="phase_3_name">المرحلة 3 · محرك تسجيل الدخول و WebView</string>
+    <string name="phase_4_name">المرحلة 4 · التشغيل التلقائي وقيود Android</string>
+    <string name="phase_5_name">المرحلة 5 · تشخيص وإصلاح مشاكل الشبكة</string>
+    <string name="phase_6_name">المرحلة 6 · الواجهات العربية والإنجليزية</string>
+    <string name="phase_7_name">المرحلة 7 · الاختبارات وبناء APK</string>
+    <string name="status_done">مكتملة</string>
+    <string name="status_upcoming">قادمة</string>
+
+    <string name="section_constraints">قيود Android في APK عادي</string>
+    <string name="constraint_portal_handler_title">استبدال تطبيق Captive Portal للنظام</string>
+    <string name="constraint_portal_handler_desc">في Android 7+ يمنع النظام التطبيقات العادية من استبدال CaptivePortalLogin تلقائياً دون صلاحيات النظام/الروت. الحل الرسمي: مراقبة NetworkCallback + إشعار فوري يفتح JOKER بضغطة واحدة.</string>
+    <string name="constraint_api23_title">Android 6 (API 23)</string>
+    <string name="constraint_api23_desc">المشروع مضبوط على minSdk 24 (Android 7.0) لتوافق مكتبات Compose و AndroidX الحديثة ضمن بيئة البناء الحالية.</string>
+    <string name="constraint_ssid_title">قراءة اسم الشبكة (SSID)</string>
+    <string name="constraint_ssid_desc">بدءاً من Android 8.1+ يتطلب النظام إذن الموقع الدقيق لعرض اسم شبكة Wi-Fi، مع بديل آمن عند رفض الإذن.</string>
+    <string name="constraint_oem_title">قيود الشركات (Xiaomi / OPPO / Vivo / Samsung)</string>
+    <string name="constraint_oem_desc">بعض الواجهات تقيّد التشغيل في الخلفية؛ سيوفر التطبيق توجيهاً واضحاً لاستثناء البطارية في المرحلة الرابعة.</string>
+    <string name="expand_cd">إظهار أو إخفاء التفاصيل</string>
+</resources>
