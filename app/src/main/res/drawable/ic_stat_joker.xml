@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <!-- Minimal monochrome Wi-Fi shield silhouette for Android status bar notifications -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2L4,5.5v5.6c0,5.2 3.4,10 8,11.4 4.6,-1.4 8,-6.2 8,-11.4V5.5L12,2zM12,17.2c-0.9,0 -1.6,-0.7 -1.6,-1.6s0.7,-1.6 1.6,-1.6 1.6,0.7 1.6,1.6 -0.7,1.6 -1.6,1.6zM15.1,13.4c-0.8,-0.8 -1.9,-1.3 -3.1,-1.3s-2.3,0.5 -3.1,1.3l-1.3,-1.3c1.2,-1.1 2.7,-1.8 4.4,-1.8s3.2,0.7 4.4,1.8l-1.3,1.3zM17.5,11c-1.5,-1.4 -3.4,-2.2 -5.5,-2.2S8,9.6 6.5,11L5.2,9.7C7,7.9 9.4,6.9 12,6.9s5,1 6.8,2.8L17.5,11z" />
+</vector>

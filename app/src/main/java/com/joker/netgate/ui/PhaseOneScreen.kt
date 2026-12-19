@@ -105,6 +105,10 @@ fun PhaseOneScreen(
     onToggleLanguage: () -> Unit,
     networkState: NetworkSnapshot = NetworkSnapshot.disconnected(),
     onRefreshNetwork: () -> Unit = {},
+    onOpenLoginPage: () -> Unit = {},
+    autoNotifyEnabled: Boolean = true,
+    onToggleAutoNotify: (Boolean) -> Unit = {},
+    onRunBackgroundCheck: () -> Boolean = { false },
     modifier: Modifier = Modifier,
 ) {
     val deviceInfo = remember { AndroidCompatibility.inspectCurrentDevice() }
@@ -127,8 +131,8 @@ fun PhaseOneScreen(
     val roadmap = listOf(
         RoadmapPhase(R.string.phase_1_name, completed = true),
         RoadmapPhase(R.string.phase_2_name, completed = true),
-        RoadmapPhase(R.string.phase_3_name, completed = false),
-        RoadmapPhase(R.string.phase_4_name, completed = false),
+        RoadmapPhase(R.string.phase_3_name, completed = true),
+        RoadmapPhase(R.string.phase_4_name, completed = true),
         RoadmapPhase(R.string.phase_5_name, completed = false),
         RoadmapPhase(R.string.phase_6_name, completed = false),
         RoadmapPhase(R.string.phase_7_name, completed = false),
@@ -190,6 +194,15 @@ fun PhaseOneScreen(
                 NetworkMonitorCard(
                     snapshot = networkState,
                     onRefreshNetwork = onRefreshNetwork,
+                    onOpenLoginPage = onOpenLoginPage,
+                )
+            }
+
+            item {
+                AutoLaunchSettingsCard(
+                    autoNotifyEnabled = autoNotifyEnabled,
+                    onToggleAutoNotify = onToggleAutoNotify,
+                    onRunBackgroundCheck = onRunBackgroundCheck,
                 )
             }
 

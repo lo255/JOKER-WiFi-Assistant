@@ -129,6 +129,18 @@ class WifiNetworkMonitor(
         }
     }
 
+    /**
+     * Returns the currently tracked Wi-Fi [Network] handle, if connected, so the internal
+     * WebView can bind portal requests directly to Wi-Fi without mobile data interference.
+     */
+    fun getCurrentWifiNetwork(): Network? {
+        val currentId = activeNetworkId
+        if (currentId != null) {
+            trackedWifiNetworks[currentId]?.network?.let { return it }
+        }
+        return connectivityManager?.let { findCurrentWifiNetwork(it) }
+    }
+
     override fun refreshSnapshot() {
         val cm = connectivityManager ?: run {
             _networkState.value = NetworkSnapshot.disconnected()

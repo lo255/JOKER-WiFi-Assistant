@@ -29,6 +29,7 @@
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
+            android:launchMode="singleTop"
             android:theme="@style/Theme.Joker"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -36,6 +37,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Non-exported receiver for notification Dismiss action (no background service needed) -->
+        <receiver
+            android:name=".autolaunch.PortalNotificationReceiver"
+            android:exported="false" />
     </application>
 
 </manifest>

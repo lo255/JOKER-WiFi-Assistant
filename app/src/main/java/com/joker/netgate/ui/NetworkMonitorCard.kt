@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Login
 import androidx.compose.material.icons.outlined.LocationOn
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.Router
@@ -25,6 +26,7 @@ import androidx.compose.material.icons.rounded.PublicOff
 import androidx.compose.material.icons.rounded.Sync
 import androidx.compose.material.icons.rounded.VpnKey
 import androidx.compose.material.icons.rounded.WifiOff
+import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -52,14 +54,15 @@ import com.joker.netgate.core.model.PortalVendor
 import com.joker.netgate.ui.localization.tr
 
 /**
- * Read-only Phase 2 live network status card powered by [com.joker.netgate.monitor.WifiNetworkMonitor].
- * Displays real Wi-Fi state, SSID, Gateway, IP, DNS, and detected captive portal metadata.
- * Does NOT include login forms or WebView (reserved for Phase 3).
+ * Live network status card powered by [com.joker.netgate.monitor.WifiNetworkMonitor].
+ * Displays real Wi-Fi state, SSID, Gateway, IP, DNS, detected captive portal metadata,
+ * and launches the Phase 3 internal login WebView.
  */
 @Composable
 fun NetworkMonitorCard(
     snapshot: NetworkSnapshot,
     onRefreshNetwork: () -> Unit,
+    onOpenLoginPage: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val permissionLauncher = rememberLauncherForActivityResult(
@@ -221,6 +224,29 @@ fun NetworkMonitorCard(
                         style = MaterialTheme.typography.labelLarge,
                     )
                 }
+            }
+
+            Button(
+                onClick = onOpenLoginPage,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 48.dp)
+                    .testTag("open_login_page_button"),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = MaterialTheme.colorScheme.primary,
+                    contentColor = MaterialTheme.colorScheme.onPrimary,
+                ),
+            ) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Outlined.Login,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp),
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(
+                    text = tr(R.string.btn_open_login_page),
+                    style = MaterialTheme.typography.labelLarge,
+                )
             }
 
             OutlinedButton(
